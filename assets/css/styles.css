@@ -8,7 +8,7 @@ html {
 
 body {
     margin: 0;
-    min-width: 1100px;
+    min-width: 0px;
     color: #fff5e8;
     background: #1e1006;
     font-family: "Trebuchet MS", Arial, sans-serif;
@@ -844,3 +844,79 @@ h4 {
   object-fit: contain;
   flex-shrink: 0;
 }
+
+
+/* Адаптация сайта для мобильных устройств */
+@media (max-width: 700px) {
+  .wrap {
+    width: calc(100% - 30px);
+    max-width: none;
+  }
+
+  .header {
+    height: auto;
+    padding: 20px 0;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .nav {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav a {
+    padding: 9px;
+  }
+
+  .header-note {
+    display: none;
+  }
+
+  .inner-page {
+    padding: 15px 0 40px;
+  }
+
+  .news-grid,
+  .rewards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .news-wide,
+  .reward-banner {
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .news-wide > img {
+    width: 100%;
+    max-width: 360px;
+  }
+
+  .reward-banner img {
+    width: 140px;
+    max-width: 100%;
+  }
+
+  .rules-intro,
+  .rules-list,
+  .article-page,
+  .article-body {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .article-cover,
+  .article-body img {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .footer {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+}
+
