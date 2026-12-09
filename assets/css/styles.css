@@ -811,3 +811,12 @@ h4 {
     max-height: 300px;
     object-fit: contain;
 }
+
+.news-card img,
+.news-wide img,
+.reward-card img,
+.rewards-grid img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
